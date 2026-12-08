@@ -1,0 +1,7 @@
+c at most one of x1..x4, pairwise, one pair forgotten
+p cnf 4 5
+-1 -2 0
+-1 -3 0
+-1 -4 0
+-2 -3 0
+-3 -4 0

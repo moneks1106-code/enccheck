@@ -1,0 +1,7 @@
+# The two constraints from the suggested snippet in PySAT issue #177
+# (https://github.com/pysathq/pysat/issues/177#issuecomment-2259730279):
+#   solver.add_atmost(lits=lits, k=upperbound, weights=weights)
+#   solver.add_atmost(lits=[-l for l in lits], k=sum(weights) - upperbound, weights=weights)
+# {U} = upper bound, {W} = sum of the weights.
+atmost lits=1 2 3 4    weights=3 3 3 3  k={U}
+atmost lits=-1 -2 -3 -4 weights=3 3 3 3 k={W}-{U}
